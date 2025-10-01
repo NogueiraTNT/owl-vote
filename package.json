@@ -1,0 +1,29 @@
+{
+  "name": "owl-vote",
+  "version": "1.0.0",
+  "description": "Projeto educacional para estudo de automação web e defesas anti-bot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "backup": "node index-backup.js"
+  },
+  "keywords": [
+    "puppeteer",
+    "automation",
+    "web-scraping",
+    "educational"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^24.10.2",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
